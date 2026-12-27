@@ -59,3 +59,8 @@ opt-level = 2
 # Custom profile for `cargo truce install --shell` (hot reload).
 [profile.shell]
 inherits = "release"
+
+# Every plug-in in a host needs a layer class of its own, or its window can stay
+# blank: see vendor/raw-window-metal/README.md in the repository of Second Brass.
+[patch.crates-io]
+raw-window-metal = { git = "https://github.com/nagualcode/secondbrass", rev = "f8580ccdbcdfceae7241393e5ac47c509ff11046" }
